@@ -16,6 +16,7 @@
 
 
 # Movie Watch List
-![Movie Watch List](https://github.com/user-attachments/assets/49e2d514-2163-4e0d-960a-afa491a195ee)
+![Movie CRUD](https://github.com/user-attachments/assets/47251976-9882-4643-b6b3-39e3424551ec)
+
 
 
