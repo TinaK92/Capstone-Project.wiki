@@ -12,7 +12,10 @@
 
 # Movie Details Page
 ![Movie Details](https://github.com/user-attachments/assets/9efcf8f7-a762-4dea-8d9e-9a0234948821)
+![Crud 1](https://github.com/user-attachments/assets/7229d319-b461-40be-8b03-9d32b2274cd7)
+
 
 # Movie Watch List
-![Movie Watch List](https://github.com/user-attachments/assets/51d77989-93d1-494f-8eae-6a7048509159)
+![Movie Watch List](https://github.com/user-attachments/assets/49e2d514-2163-4e0d-960a-afa491a195ee)
+
 
